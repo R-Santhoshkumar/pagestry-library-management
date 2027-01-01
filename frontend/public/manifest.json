@@ -1,0 +1,15 @@
+{
+  "short_name": "Pagestry",
+  "name": "Pagestry — Open Library Platform",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2C2C2C",
+  "background_color": "#2C2C2C"
+}

@@ -1,0 +1,99 @@
+{
+  "curator": {
+    "name": "Elena Carter",
+    "email": "admin@pagestry.app",
+    "role": "Head Librarian",
+    "image": null
+  },
+  "demoAccounts": [
+    {
+      "id": 1,
+      "username": "demo_admin",
+      "demoKey": "DemoAdmin@123",
+      "name": "Demo Admin",
+      "email": "demo.admin@pagestry.app",
+      "role": "Admin (Read-Only)",
+      "role_key": "admin",
+      "access_mode": "read_only"
+    },
+    {
+      "id": 2,
+      "username": "demo_librarian",
+      "demoKey": "DemoLibrarian@123",
+      "name": "Demo Librarian",
+      "email": "demo.librarian@pagestry.app",
+      "role": "Librarian (Read-Only)",
+      "role_key": "librarian",
+      "access_mode": "read_only"
+    },
+    {
+      "id": 3,
+      "username": "demo_member",
+      "demoKey": "DemoMember@123",
+      "name": "Demo Member",
+      "email": "demo.member@pagestry.app",
+      "role": "Member (Read-Only)",
+      "role_key": "member",
+      "access_mode": "read_only"
+    }
+  ],
+  "books": [
+    { "id": 1, "book_id": "TEC-101", "title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "publisher": "O'Reilly Media", "edition": "1st", "year": "2017", "isbn": "978-1449373320", "status": "Available", "image": null },
+    { "id": 2, "book_id": "TEC-102", "title": "Clean Code: A Handbook of Agile Craftsmanship", "author": "Robert C. Martin", "publisher": "Prentice Hall", "edition": "1st", "year": "2008", "isbn": "978-0132350884", "status": "Issued", "image": null },
+    { "id": 3, "book_id": "TEC-103", "title": "The Pragmatic Programmer", "author": "David Thomas & Andrew Hunt", "publisher": "Addison-Wesley", "edition": "2nd", "year": "2019", "isbn": "978-0135957059", "status": "Available", "image": null },
+    { "id": 4, "book_id": "TEC-104", "title": "System Design Interview", "author": "Alex Xu", "publisher": "ByteByteGo", "edition": "1st", "year": "2020", "isbn": "978-1736049112", "status": "Borrow Requested", "image": null },
+    { "id": 5, "book_id": "TEC-105", "title": "Refactoring: Improving the Design of Existing Code", "author": "Martin Fowler", "publisher": "Addison-Wesley", "edition": "2nd", "year": "2018", "isbn": "978-0134757599", "status": "Available", "image": null },
+    { "id": 6, "book_id": "FIC-201", "title": "Project Hail Mary", "author": "Andy Weir", "publisher": "Ballantine Books", "edition": "1st", "year": "2021", "isbn": "978-0593135204", "status": "Available", "image": null },
+    { "id": 7, "book_id": "FIC-202", "title": "Dune", "author": "Frank Herbert", "publisher": "Ace Books", "edition": "Deluxe", "year": "2019", "isbn": "978-0441172719", "status": "Issued", "image": null },
+    { "id": 8, "book_id": "FIC-203", "title": "The Midnight Library", "author": "Matt Haig", "publisher": "Viking", "edition": "1st", "year": "2020", "isbn": "978-0525559474", "status": "Available", "image": null },
+    { "id": 9, "book_id": "FIC-204", "title": "Klara and the Sun", "author": "Kazuo Ishiguro", "publisher": "Knopf", "edition": "1st", "year": "2021", "isbn": "978-0593318171", "status": "On Due", "image": null },
+    { "id": 10, "book_id": "FIC-205", "title": "The Shadow of the Wind", "author": "Carlos Ruiz Zafón", "publisher": "Penguin Books", "edition": "Reprint", "year": "2005", "isbn": "978-0143034902", "status": "Available", "image": null },
+    { "id": 11, "book_id": "SCI-301", "title": "A Brief History of Time", "author": "Stephen Hawking", "publisher": "Bantam", "edition": "Anniversary", "year": "1998", "isbn": "978-0553380163", "status": "Available", "image": null },
+    { "id": 12, "book_id": "SCI-302", "title": "The Gene: An Intimate History", "author": "Siddhartha Mukherjee", "publisher": "Scribner", "edition": "1st", "year": "2016", "isbn": "978-1476733500", "status": "Return Requested", "image": null },
+    { "id": 13, "book_id": "SCI-303", "title": "Astrophysics for People in a Hurry", "author": "Neil deGrasse Tyson", "publisher": "W. W. Norton", "edition": "1st", "year": "2017", "isbn": "978-0393609394", "status": "Available", "image": null },
+    { "id": 14, "book_id": "SCI-304", "title": "Entangled Life", "author": "Merlin Sheldrake", "publisher": "Random House", "edition": "1st", "year": "2020", "isbn": "978-0525510314", "status": "Available", "image": null },
+    { "id": 15, "book_id": "BUS-401", "title": "Atomic Habits", "author": "James Clear", "publisher": "Avery", "edition": "1st", "year": "2018", "isbn": "978-0735211292", "status": "Issued", "image": null },
+    { "id": 16, "book_id": "BUS-402", "title": "The Psychology of Money", "author": "Morgan Housel", "publisher": "Harriman House", "edition": "1st", "year": "2020", "isbn": "978-0857197689", "status": "Available", "image": null },
+    { "id": 17, "book_id": "BUS-403", "title": "Thinking, Fast and Slow", "author": "Daniel Kahneman", "publisher": "Farrar, Straus & Giroux", "edition": "1st", "year": "2011", "isbn": "978-0374533557", "status": "Available", "image": null },
+    { "id": 18, "book_id": "BUS-404", "title": "Zero to One", "author": "Peter Thiel", "publisher": "Currency", "edition": "1st", "year": "2014", "isbn": "978-0804139298", "status": "Available", "image": null },
+    { "id": 19, "book_id": "HIS-501", "title": "Sapiens: A Brief History of Humankind", "author": "Yuval Noah Harari", "publisher": "Harper", "edition": "1st", "year": "2015", "isbn": "978-0062316097", "status": "On Due", "image": null },
+    { "id": 20, "book_id": "HIS-502", "title": "Meditations", "author": "Marcus Aurelius", "publisher": "Modern Library", "edition": "Hays Trans.", "year": "2002", "isbn": "978-0679642602", "status": "Available", "image": null },
+    { "id": 21, "book_id": "HIS-503", "title": "The Silk Roads", "author": "Peter Frankopan", "publisher": "Vintage", "edition": "1st", "year": "2017", "isbn": "978-1101912379", "status": "Available", "image": null },
+    { "id": 22, "book_id": "DES-601", "title": "The Design of Everyday Things", "author": "Don Norman", "publisher": "Basic Books", "edition": "Revised", "year": "2013", "isbn": "978-0465050659", "status": "Available", "image": null },
+    { "id": 23, "book_id": "DES-602", "title": "Refactoring UI", "author": "Adam Wathan & Steve Schoger", "publisher": "Tailwind Labs", "edition": "1st", "year": "2018", "isbn": "978-0999999901", "status": "Issued", "image": null },
+    { "id": 24, "book_id": "DES-603", "title": "Steal Like an Artist", "author": "Austin Kleon", "publisher": "Workman Publishing", "edition": "1st", "year": "2012", "isbn": "978-0761169253", "status": "Available", "image": null }
+  ],
+  "borrows": [
+    { "borrow_id": "BRW-1001", "book_id": "TEC-102", "borrower_name": "Maya Lin", "borrower_email": "ma**@example.com", "register_id": "MEM-1042", "role": "Member", "borrow_date": "02/12/2026", "return_date": "02/02/2027" },
+    { "borrow_id": "BRW-1002", "book_id": "FIC-202", "borrower_name": "Daniel Brooks", "borrower_email": "da****@example.com", "register_id": "MEM-1088", "role": "Premium Member", "borrow_date": "10/12/2026", "return_date": "10/02/2027" },
+    { "borrow_id": "BRW-1003", "book_id": "FIC-204", "borrower_name": "Priya Nair", "borrower_email": "pr***@example.com", "register_id": "MEM-1019", "role": "Member", "borrow_date": "15/10/2026", "return_date": "15/12/2026" },
+    { "borrow_id": "BRW-1004", "book_id": "BUS-401", "borrower_name": "Lucas Rivera", "borrower_email": "lu***@example.com", "register_id": "MEM-1104", "role": "Researcher", "borrow_date": "20/12/2026", "return_date": "20/02/2027" },
+    { "borrow_id": "BRW-1005", "book_id": "HIS-501", "borrower_name": "Hannah Abbott", "borrower_email": "ha****@example.com", "register_id": "MEM-1033", "role": "Member", "borrow_date": "01/10/2026", "return_date": "01/12/2026" },
+    { "borrow_id": "BRW-1006", "book_id": "SCI-302", "borrower_name": "Omar Hassan", "borrower_email": "om**@example.com", "register_id": "MEM-1071", "role": "Researcher", "borrow_date": "05/11/2026", "return_date": "05/01/2027" },
+    { "borrow_id": "BRW-1007", "book_id": "DES-602", "borrower_name": "Chloe Park", "borrower_email": "ch***@example.com", "register_id": "MEM-1125", "role": "Member", "borrow_date": "18/12/2026", "return_date": "18/02/2027" }
+  ],
+  "notifications": [
+    { "id": 1, "request_id": "REQ-9001", "book_id": "TEC-104", "title": "System Design Interview", "borrower_name": "Noah Patel", "borrower_email": "no**@example.com", "register_id": "MEM-1140", "role": "Member", "borrow_date": "01/01/2027", "return_date": "01/03/2027", "status": "Borrow Request" },
+    { "id": 2, "request_id": "REQ-9002", "book_id": "SCI-302", "title": "The Gene: An Intimate History", "borrower_name": "Omar Hassan", "borrower_email": "om**@example.com", "register_id": "MEM-1071", "role": "Researcher", "borrow_date": "05/11/2026", "return_date": "05/01/2027", "status": "Return Request" }
+  ],
+  "resources": [
+    { "id": 1, "course_id": "RES-CS01", "course_name": "Distributed Systems Architecture Field Guide", "programme": "Technology", "sem": "Guide", "year": "2026", "ques_link": "https://pdos.csail.mit.edu/6.824/notes/" },
+    { "id": 2, "course_id": "RES-CS02", "course_name": "Web Accessibility Checklist & Patterns", "programme": "Design & UX", "sem": "Reference", "year": "2026", "ques_link": "https://www.w3.org/WAI/standards-guidelines/wcag/" },
+    { "id": 3, "course_id": "RES-SC01", "course_name": "Open Handbook of Modern Cosmology", "programme": "Science", "sem": "Handbook", "year": "2025", "ques_link": "https://arxiv.org/list/astro-ph/recent" },
+    { "id": 4, "course_id": "RES-BU01", "course_name": "Founder's Playbook: Metrics & Unit Economics", "programme": "Business", "sem": "Guide", "year": "2026", "ques_link": "https://www.ycombinator.com/library" },
+    { "id": 5, "course_id": "RES-HI01", "course_name": "World Digital Library Historical Maps Archive", "programme": "History", "sem": "Archive", "year": "2025", "ques_link": "https://www.loc.gov/collections/world-digital-library/" },
+    { "id": 6, "course_id": "RES-FI01", "course_name": "Classic Literature Reading List & Study Notes", "programme": "Literature", "sem": "Reading List", "year": "2026", "ques_link": "https://www.gutenberg.org/" },
+    { "id": 7, "course_id": "RES-CS03", "course_name": "Practical SQL & Database Indexing Cheatsheet", "programme": "Technology", "sem": "Cheatsheet", "year": "2026", "ques_link": "https://use-the-index-luke.com/" },
+    { "id": 8, "course_id": "RES-DE01", "course_name": "Typography & Grid Systems Visual Primer", "programme": "Design & UX", "sem": "Guide", "year": "2025", "ques_link": "https://practicaltypography.com/" },
+    { "id": 9, "course_id": "RES-SC02", "course_name": "Linear Algebra Visual Intuition Notes", "programme": "Science", "sem": "Handbook", "year": "2025", "ques_link": "https://www.3blue1brown.com/" },
+    { "id": 10, "course_id": "RES-BU02", "course_name": "Personal Finance Foundations Workbook", "programme": "Business", "sem": "Workbook", "year": "2026", "ques_link": "https://www.khanacademy.org/college-careers-more/personal-finance" }
+  ],
+  "logs": [
+    { "id": 1, "operation_id": "LOG-1001", "name": "Elena Carter", "email": "ad***@pagestry.app", "register_id": "LIB-001", "role": "Head Librarian", "book_id": "TEC-101", "title": "Designing Data-Intensive Applications", "isbn": "978-1449373320", "publisher": "O'Reilly Media", "author": "Martin Kleppmann", "year": "2017", "mode_of_operation": "Book Added", "createdAt": "2026-12-28T09:15:00.000Z" },
+    { "id": 2, "operation_id": "LOG-1002", "name": "Maya Lin", "email": "ma**@example.com", "register_id": "MEM-1042", "role": "Member", "book_id": "TEC-102", "title": "Clean Code: A Handbook of Agile Craftsmanship", "isbn": "978-0132350884", "publisher": "Prentice Hall", "author": "Robert C. Martin", "year": "2008", "mode_of_operation": "Book Issued", "createdAt": "2026-12-29T11:30:00.000Z" },
+    { "id": 3, "operation_id": "LOG-1003", "name": "Noah Patel", "email": "no**@example.com", "register_id": "MEM-1140", "role": "Member", "book_id": "TEC-104", "title": "System Design Interview", "isbn": "978-1736049112", "publisher": "ByteByteGo", "author": "Alex Xu", "year": "2020", "mode_of_operation": "Borrow Request", "createdAt": "2027-01-01T08:45:00.000Z" },
+    { "id": 4, "operation_id": "LOG-1004", "name": "Omar Hassan", "email": "om**@example.com", "register_id": "MEM-1071", "role": "Researcher", "book_id": "SCI-302", "title": "The Gene: An Intimate History", "isbn": "978-1476733500", "publisher": "Scribner", "author": "Siddhartha Mukherjee", "year": "2016", "mode_of_operation": "Return Request", "createdAt": "2027-01-01T10:12:00.000Z" },
+    { "id": 5, "operation_id": "LOG-1005", "name": "Elena Carter", "email": "ad***@pagestry.app", "register_id": "LIB-001", "role": "Head Librarian", "book_id": "DES-601", "title": "The Design of Everyday Things", "isbn": "978-0465050659", "publisher": "Basic Books", "author": "Don Norman", "year": "2013", "mode_of_operation": "Book Edited", "createdAt": "2026-12-27T14:20:00.000Z" },
+    { "id": 6, "operation_id": "LOG-1006", "name": "Lucas Rivera", "email": "lu***@example.com", "register_id": "MEM-1104", "role": "Researcher", "book_id": "BUS-401", "title": "Atomic Habits", "isbn": "978-0735211292", "publisher": "Avery", "author": "James Clear", "year": "2018", "mode_of_operation": "Book Issued", "createdAt": "2026-12-26T16:05:00.000Z" }
+  ]
+}
