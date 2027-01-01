@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import api from "../utils/api";
 import { motion } from "framer-motion";
 import { FaSearch, FaSlidersH, FaArrowRight } from "react-icons/fa";
 
@@ -11,8 +10,9 @@ function SearchPage() {
   const handleNormalSearch = async (e) => {
     e.preventDefault();
     try {
-      const response = await api.post("/task/search", { title: searchQuery });
-      navigate("/ResultPage", { state: { searchResult: response.data } });
+      const response = await fetch(`http://localhost:5001/search?q=${searchQuery}`);
+      const data = await response.json();
+      navigate("/ResultPage", { state: { searchResult: data } });
     } catch (error) {
       console.error("Error during normal search:", error);
       navigate("/ResultPage", { state: { searchResult: [] } });

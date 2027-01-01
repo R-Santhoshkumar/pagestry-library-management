@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import api from "../utils/api";
+import axios from "axios";
 import {
   FaBook,
   FaCheckCircle,
@@ -20,8 +20,8 @@ const BookInfoBar = () => {
   const [status, setStatus] = useState("loading"); // loading | live | offline
 
   useEffect(() => {
-    api
-      .get("/task/bookinfostatus")
+    axios
+      .get("http://localhost:5001/api/task/bookinfostatus")
       .then((response) => {
         setBookData(response.data);
         setStatus("live");
@@ -105,7 +105,7 @@ const BookInfoBar = () => {
                 : "bg-slate-400"
             }`}
           />
-          {status === "live" ? "Demo Data" : status === "loading" ? "Syncing" : "API Offline"}
+          {status === "live" ? "Live" : status === "loading" ? "Syncing" : "API Offline"}
         </span>
       </div>
 

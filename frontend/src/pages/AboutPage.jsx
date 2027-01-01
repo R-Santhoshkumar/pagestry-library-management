@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import api from "../utils/api";
+import axios from "axios";
 import {
   FaBullseye,
   FaEye,
@@ -43,7 +43,7 @@ function AboutPage() {
   useEffect(() => {
     async function fetchAdminDetails() {
       try {
-        const response = await api.get("/task/search-admin");
+        const response = await axios.get("http://localhost:5001/api/task/search-admin");
         if (response.data.success && response.data.details) {
           setAdminDetails({
             name: response.data.details.name || "Elena Carter",

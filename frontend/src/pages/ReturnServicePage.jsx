@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../utils/api";
+import axios from "axios";
 import { motion } from "framer-motion";
 import {
   FaUndoAlt,
@@ -37,12 +37,16 @@ function ReturnServicePage() {
   const fetchIssued = async (criteria = {}) => {
     setLoading(true);
     try {
-      const response = await api.post("/task/return_books", {
-        register_id: criteria.register_id || "",
-        book_id: criteria.book_id || "",
-        borrow_id: criteria.borrow_id || "",
-        borrower_name: criteria.name || "",
-      });
+      const response = await axios.post(
+        "http://localhost:5001/api/task/return_books",
+        {
+          register_id: criteria.register_id || "",
+          book_id: criteria.book_id || "",
+          borrow_id: criteria.borrow_id || "",
+          borrower_name: criteria.name || "",
+        },
+        { headers: { "Content-Type": "application/json" } }
+      );
       setSearchResults(Array.isArray(response.data) ? response.data : []);
     } catch (error) {
       console.error("Error loading issued books:", error);

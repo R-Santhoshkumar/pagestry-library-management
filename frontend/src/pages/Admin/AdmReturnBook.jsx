@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../../utils/api";
+import axios from "axios";
 import { motion } from "framer-motion";
 import Alert from "@mui/material/Alert";
 import Snackbar from "@mui/material/Snackbar";
@@ -58,12 +58,16 @@ function AdmReturnPage() {
     setAlertOpen(false);
     setLoading(true);
     try {
-      const response = await api.post("/task/return_books", {
-        register_id: filters.register_id,
-        book_id: filters.book_id,
-        borrow_id: filters.borrow_id,
-        borrower_name: filters.name,
-      });
+      const response = await axios.post(
+        "http://localhost:5001/api/task/return_books",
+        {
+          register_id: filters.register_id,
+          book_id: filters.book_id,
+          borrow_id: filters.borrow_id,
+          borrower_name: filters.name,
+        },
+        { headers: { "Content-Type": "application/json" } }
+      );
       setSearchResults(Array.isArray(response.data) ? response.data : []);
       setSearchPerformed(true);
     } catch (error) {

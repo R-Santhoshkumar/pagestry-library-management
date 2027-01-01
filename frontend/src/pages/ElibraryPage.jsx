@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import api from "../utils/api";
+import axios from "axios";
 import {
   FaSearch,
   FaBookOpen,
@@ -52,11 +52,14 @@ function ElibraryPage() {
   const fetchResources = async (filters = {}) => {
     setLoading(true);
     try {
-      const response = await api.post("/task/Question_search", {
-        programme: filters.programme || "",
-        semester: filters.semester || "",
-        course_name: filters.course_name || "",
-      });
+      const response = await axios.post(
+        "http://localhost:5001/api/task/Question_search",
+        {
+          programme: filters.programme || "",
+          semester: filters.semester || "",
+          course_name: filters.course_name || "",
+        }
+      );
       setResults(response.data.success ? response.data.data : []);
     } catch (error) {
       console.error("Error loading resources:", error);

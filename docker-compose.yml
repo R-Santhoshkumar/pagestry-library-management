@@ -1,0 +1,22 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: shelfcraft-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-shelfcraft_root_pw}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-shelfcraft_db}
+      MYSQL_USER: ${MYSQL_USER:-shelfcraft}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-shelfcraft_pw}
+    ports:
+      - "${MYSQL_PORT:-3307}:3306"
+    volumes:
+      - shelfcraft_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p$$MYSQL_ROOT_PASSWORD"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  shelfcraft_mysql_data:

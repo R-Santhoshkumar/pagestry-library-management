@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../utils/api";
+import axios from "axios";
 import { motion } from "framer-motion";
 import { FaBookMedical, FaSearch } from "react-icons/fa";
 import BookSearchForm from "../components/ui/BookSearchForm";
@@ -32,7 +32,11 @@ function BorrowServicePage() {
       const payload = { ...criteria };
       if (statusFilter !== "All") payload.status = statusFilter;
 
-      const response = await api.post("/task/search", payload);
+      const response = await axios.post(
+        "http://localhost:5001/api/task/search",
+        payload,
+        { headers: { "Content-Type": "application/json" } }
+      );
       setSearchResults(Array.isArray(response.data) ? response.data : []);
     } catch (error) {
       console.error("Error loading catalog:", error);

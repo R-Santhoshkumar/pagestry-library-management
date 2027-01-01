@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../../utils/api";
+import axios from "axios";
 import { motion } from "framer-motion";
 import { FaBookMedical, FaSearch } from "react-icons/fa";
 import BookSearchForm from "../../components/ui/BookSearchForm";
@@ -37,7 +37,11 @@ function AdmServices() {
     e.preventDefault();
     setLoading(true);
     try {
-      const response = await api.post("/task/search", filters);
+      const response = await axios.post(
+        "http://localhost:5001/api/task/search",
+        filters,
+        { headers: { "Content-Type": "application/json" } }
+      );
       setSearchResults(Array.isArray(response.data) ? response.data : []);
       setSearchPerformed(true);
     } catch (error) {

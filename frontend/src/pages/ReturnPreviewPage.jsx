@@ -1,4 +1,4 @@
-import api from "../utils/api";
+import axios from "axios";
 import React, { useState } from "react";
 import { useLocation, useNavigate, Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -48,7 +48,7 @@ function ReturnPreviewPage() {
     e.preventDefault();
     setLoading(true);
     try {
-      const otpResponse = await api.post("/task/send_otp", {
+      const otpResponse = await axios.post("http://localhost:5001/api/task/send_otp", {
         borrower_email: bookDetails.borrower_email,
         book_id: bookDetails.book_id,
         borrower_name: bookDetails.borrower_name,
@@ -73,7 +73,7 @@ function ReturnPreviewPage() {
     e.preventDefault();
     setLoading(true);
     try {
-      const verifyResponse = await api.post("/task/verify_otp", {
+      const verifyResponse = await axios.post("http://localhost:5001/api/task/verify_otp", {
         email: bookDetails.borrower_email,
         otp,
         book_id: bookDetails.book_id,
@@ -81,7 +81,7 @@ function ReturnPreviewPage() {
 
       if (verifyResponse.data.success) {
         showToast("OTP verified successfully");
-        const response = await api.post("/task/return_submission", {
+        const response = await axios.post("http://localhost:5001/api/task/return_submission", {
           book_id: bookDetails.book_id,
           book_details: bookDetails,
         });
@@ -98,7 +98,7 @@ function ReturnPreviewPage() {
       }
     } catch (error) {
       console.error("Error verifying OTP:", error);
-      showToast(error.response?.data?.message || "An error occurred while verifying the OTP", "error");
+      showToast("An error occurred while verifying the OTP", "error");
     } finally {
       setLoading(false);
     }

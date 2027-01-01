@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../../utils/api";
+import axios from "axios";
 import { motion } from "framer-motion";
 import Alert from "@mui/material/Alert";
 import Snackbar from "@mui/material/Snackbar";
@@ -47,7 +47,11 @@ function AdmSearchPage() {
     setAlertOpen(false);
     setLoading(true);
     try {
-      const response = await api.post("/task/search", filters);
+      const response = await axios.post(
+        "http://localhost:5001/api/task/search",
+        filters,
+        { headers: { "Content-Type": "application/json" } }
+      );
       setSearchResults(Array.isArray(response.data) ? response.data : []);
       setSearchPerformed(true);
     } catch (error) {

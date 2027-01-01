@@ -21,7 +21,6 @@ import {
   FaChartPie,
 } from "react-icons/fa";
 import { useTheme } from "../context/ThemeContext";
-import api from "../utils/api";
 
 ChartJS.register(
   Title,
@@ -183,8 +182,8 @@ const Dashboard = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const response = await api.get("/task/dashboard-data");
-        const result = response.data;
+        const response = await fetch("http://localhost:5001/api/task/dashboard-data");
+        const result = await response.json();
         if (result.success) {
           setData({
             bookIdData: result.data.bookIdData || {},
@@ -294,7 +293,7 @@ const Dashboard = () => {
                 : "bg-amber-500"
             }`}
           />
-          {apiState === "live" ? "Static Demo Data" : apiState === "loading" ? "Loading…" : "Offline"}
+          {apiState === "live" ? "Live MySQL Data" : apiState === "loading" ? "Loading…" : "Backend Offline"}
         </span>
       </div>
 

@@ -2,13 +2,15 @@ import React, { useEffect } from "react";
 
 import { NavLink, useNavigate } from "react-router-dom";
 import Cookies from "js-cookie";
-import api from "../utils/api";
+import axios from "axios";
 
 function SideNavBar() {
   const navigate = useNavigate();
 
   async function handleLogout() {
-    const response = await api.get("/auth/logout");
+    const response = await axios.get("http://localhost:5001/api/auth/logout"
+
+    );
 
     if (response.data.success) {
       console.log("Logout Successful!");
