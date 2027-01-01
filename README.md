@@ -18,6 +18,7 @@ This repository uses a **two-branch model** so visitors can explore a zero-backe
 - [Repository Branches](#repository-branches)
 - [Architecture Diagrams](#architecture-diagrams)
 - [Directory Trees](#directory-trees)
+- [Screenshots](#screenshots)
 - [Tech Stack](#tech-stack)
 - [Read-Only Demo RBAC Accounts](#read-only-demo-rbac-accounts)
 - [Installation & Running Locally](#installation--running-locally)
@@ -123,7 +124,8 @@ Library-Management/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── screenshots/                        # Legacy project preview screenshots
+├── old-screenshots/                    # Legacy (previous UI) screenshots
+├── screenshots/                        # Current Pagestry UI screenshots
 └── frontend/
     ├── package.json
     ├── package-lock.json
@@ -262,6 +264,29 @@ Library-Management/
 │       └── Return_confirm.hbs
 └── frontend/                           # Same UI structure as main (Axios calls backend API)
 ```
+
+---
+
+## Screenshots
+
+- **`screenshots/`** — Current **Pagestry** UI screenshots *(placeholder ready for new captures)*.
+- **`old-screenshots/`** — Archived screenshots from the **previous (legacy) version** of the site, kept for comparison and historical reference.
+
+<details>
+<summary>View archived legacy screenshots (<code>old-screenshots/</code>)</summary>
+
+| Page | Preview |
+| --- | --- |
+| Home | ![Legacy Home](old-screenshots/home_page_screenshot.png) |
+| Dashboard | ![Legacy Dashboard](old-screenshots/Dashboard_screenshot.png) |
+| Services | ![Legacy Services](old-screenshots/services_option_screenshot.png) |
+| Book Request Service | ![Legacy Book Request Service](old-screenshots/book_request_service_screenshot.png) |
+| E-Library | ![Legacy E-Library](old-screenshots/Elibrary_screenshot.png) |
+| Admin Login | ![Legacy Admin Login](old-screenshots/Admin_login_screenshot.png) |
+| About Us | ![Legacy About Us](old-screenshots/Aboutus_screenshot.png) |
+| About Us Gallery | ![Legacy About Us Gallery](old-screenshots/aboutus_gallery_screenshot.png) |
+
+</details>
 
 ---
 
