@@ -124,8 +124,7 @@ Library-Management/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── old-screenshots/                    # Legacy (previous UI) screenshots
-├── screenshots/                        # Current Pagestry UI screenshots
+├── old-screenshots/                    # Legacy screenshots from the previous version of the site
 └── frontend/
     ├── package.json
     ├── package-lock.json
@@ -269,11 +268,12 @@ Library-Management/
 
 ## Screenshots
 
-- **`screenshots/`** — Current **Pagestry** UI screenshots *(placeholder ready for new captures)*.
-- **`old-screenshots/`** — Archived screenshots from the **previous (legacy) version** of the site, kept for comparison and historical reference.
+The **`old-screenshots/`** folder contains screenshots from the **previous (old) version** of the site, kept for comparison and historical reference.
+
+The application has since been **upgraded to Pagestry** with a redesigned UI, improved workflows, and hardened security. Instead of static screenshots, you can explore the **upgraded Pagestry interface live** via the deployed demo from the `main` branch.
 
 <details>
-<summary>View archived legacy screenshots (<code>old-screenshots/</code>)</summary>
+<summary>View old site screenshots (<code>old-screenshots/</code>)</summary>
 
 | Page | Preview |
 | --- | --- |
